@@ -1,1 +1,11 @@
-Welcome to the CPP17Tests wiki!
+Overview of Branches
+====================
+
+|branch|purpose|source|
+|---|---|---|
+|master|none/no branch is a true master branch||
+|empty|branch here for new empty branches||
+|cpp11|contains various tests of C++11 features|[_C++11 FAQ_ by Bjarne Stroustrup](http://www.stroustrup.com/C++11FAQ.html#11)|
+|cpp14|contains various tests of C++11/14 features|_Effective Modern C++_ by Scott Meyers|
+|exceptional|bundles items from the book _Exceptional C++_|_Exceptional C++_ by Herb Sutter |
+|template_metaprogramming|bundles items from the book _C++ Template Metaprogramming_|_C++ Template Metaprogramming_ by D. Abraham & A. Gurtovoy|

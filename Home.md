@@ -11,7 +11,11 @@
 |[template_metaprogramming](https://github.com/Kwasniok/CPP17Tests/tree/template_metaprogramming)|bundles items from the book _C++ Template Metaprogramming_|_C++ Template Metaprogramming_ by D. Abraham & A. Gurtovoy|
 
 # Highlighted Branches
-[Allocation Register with random bad allocation simulation](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_allocation_register_and_random_bad_alloc) (code2go)
+[Allocation register with random bad allocation simulation](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_allocation_register_and_random_bad_alloc) (code2go)
+
+[Ultimate test for userdefined conversion](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_userdefined_conversion)
+
+[Spped test for dereferencing operations](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_dereferencing_speed_test) (code2go)
 
 _code2go marks code as ready to be used (i.e. cleaned, designed, documented & tested)_
 

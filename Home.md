@@ -13,9 +13,9 @@
 # Highlighted Branches
 [Allocation register with random bad allocation simulation](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_allocation_register_and_random_bad_alloc) (code2go)
 
-[Ultimate test for userdefined conversion](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_userdefined_conversion)
+[Ultimate test for userdefined conversion](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_userdefined_conversion) (code2go)
 
-[Spped test for dereferencing operations](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_dereferencing_speed_test) (code2go)
+[Spped test for dereferencing operations](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_dereferencing_speed_test)
 
 _code2go marks code as ready to be used (i.e. cleaned, designed, documented & tested)_
 

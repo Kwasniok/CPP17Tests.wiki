@@ -12,4 +12,19 @@
 # Highlighted Branches
 [Allocation Register with random bad allocation simulation](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_allocation_register_and_random_bad_alloc) (code2go)
 
+## Exceptional Problems
+|nr.|description|focus|
+|---|---|---|
+[002](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_002)|case insensitive string|type traits|
+[002_extended](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_002_extended)|generalized insensitive string|type traits and STL-style template programming|
+[004](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_004)|fixed size vector|iterators|
+[008](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_008)|stack implementation|exception neutrality, exception safety and design choices|
+[009](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_009)|follow-up||
+[012](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_012)|follow-up||
+[013](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_013)|follow-up||
+[014](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_014)|follow-up||
+[019](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_019)|simple real world example function|exception safety & neutrality|
+[020](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_020)|complex numbers|member & non-member functions and how to implement them|
+[021](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_21)|'simple' inheritance of functions|pitfalls of function overload, function hiding and function override in case of inheritance|
+
 _code2go marks code as ready to be used (i.e. cleaned, designed, documented & tested)_

@@ -33,3 +33,4 @@ _code2go marks code as ready to be used (i.e. cleaned, designed, documented & te
 [019](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_019)|simple real world example function|exception safety & neutrality|
 [020](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_020)|complex numbers|member & non-member functions and how to implement them|
 [021](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_21)|'simple' inheritance of functions|pitfalls of function overload, function hiding and function override in case of inheritance|
+[034](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_034)|very interesting case of compile issue with name lookup|namspaces, lookup, and name hiding|

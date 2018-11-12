@@ -15,6 +15,8 @@
 
 [Ultimate test for userdefined conversion](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_userdefined_conversion) (code2go)
 
+[Simple logging tool which supporst multiple streams and stream syntax](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_logger) (code2go)
+
 [Spped test for dereferencing operations](https://github.com/Kwasniok/CPP17Tests/tree/exceptional_dereferencing_speed_test)
 
 _code2go marks code as ready to be used (i.e. cleaned, designed, documented & tested)_
